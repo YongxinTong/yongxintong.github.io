@@ -23,14 +23,9 @@ redirect_from:
 研究方向
 ------
 
-+ 联邦计算：联邦大模型、联邦微调、图联邦学习、异质联邦学习
-+ 时空大数据智能计算：时空大模型、时序预测、轨迹挖掘
-+ 向量数据库：面向大模型的高维向量检索、联邦向量数据库
-+ 群体智能：大模型智能体、群智任务分配、时空众包计算
-
 + 联邦学习：联邦大模型、联邦微调、联邦检索增强生成
-+ AI-Ready数据引擎：大模型数据
-+ 向量数据库：面向大模型的高维向量检索、联邦向量数据库
++ AI-Ready数据引擎：多模态数据精炼、训练数据合成
++ 向量数据库：超大规模向量检索、混合检索
 + 大模型智能体：智能体记忆、智能体原生数据库
 + 时空大数据智能计算：时空大模型、时序预测、轨迹挖掘
 
@@ -43,14 +38,14 @@ redirect_from:
 - 国家杰出青年科学基金项目，2024  
 - [中国电子学会青年科学家奖](/assets/academic-honors/cie-young-scientist-2024.pdf)，2024
 - [DASFAA 2023会议最佳论文奖](/assets/academic-honors/dasfaa-2023-best-paper.pdf)，2023
-- [中国电子学会自然科学一等奖（排名1）](https://www.cie-info.org.cn/site/content/4580.html)，2022  
+- [中国电子学会自然科学一等奖（排名1）](/assets/academic-honors/CIE.jpg)，2022
 - [IEEE MDM 2021会议最佳论文奖](/assets/academic-honors/ieee-mdm-2021-best-paper.png)，2021
 - [KDD Cup 2020强化学习赛道冠军](/assets/academic-honors/kdd-cup-2020-champion.pdf)，2020
 - 国家优秀青年科学基金项目，2018  
 - [阿里巴巴达摩院青橙奖（首届）](/assets/academic-honors/damo-young-fellow-2018.pdf)（[1](/assets/academic-honors/damo-young-fellow-2018-1.jpg), [2](https://damo.alibaba.com/damo-academy-young-fellow)），2018
 - [WAIM 2016会议最佳论文奖](/assets/academic-honors/waim-2016-best-paper.png)，2016
 - [VLDB 2014杰出演示系统奖](http://www.cse.ust.hk/News/ACM_VLDB2014/)，2014  
-- [微软学者奖学金](http://research.microsoft.com/en-us/collaboration/global/asia-pacific/talent/fellows.aspx)（[1](http://www.msra.cn/Articles/ArticleItem.aspx?Guid=22bf1497-6ffa-47aa-8158-41f8d3bc6c04), [2](http://www.cse.ust.hk/News/MS_Fellowship2012/)），2012 
+- [微软学者奖学金](http://research.microsoft.com/en-us/collaboration/global/asia-pacific/talent/fellows.aspx)，2012
 - [萨师煊优秀学生论文奖](/assets/academic-honors/ndbc-2009-best-student-paper.pdf)，2009
 
 
