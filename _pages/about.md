@@ -9,11 +9,10 @@ redirect_from:
 
 ---
 
-Yongxin Tong is a Professor and Ph.D. supervisor at the <a href="http://scse.buaa.edu.cn/" target="_blank" style="text-decoration:none;">School of Computer Science and Engineering</a> at <a href="http://ev.buaa.edu.cn/" target="_blank" style="text-decoration:none;">Beihang University (BUAA)</a>. He is a recipient of the National Science Fund for Distinguished Young Scholars and the Excellent Young Scientists Fund. He currently serves as Vice Dean of the School of Computer Science, Director of the Beijing Key Laboratory of Intelligent Native Data Systems, Vice Chair of the Intelligent Services Technical Committee of the Chinese Association for Artificial Intelligence (CAAI), Deputy Director of the Membership and Branch Working Committee of the China Computer Federation (CCF), and Head of the CCF "CCF Goes to Universities" Working Group.
+Yongxin Tong is a Professor and Ph.D. supervisor at the <a href="http://scse.buaa.edu.cn/" target="_blank" style="text-decoration:none;">School of Computer Science and Engineering</a> at <a href="http://ev.buaa.edu.cn/" target="_blank" style="text-decoration:none;">Beihang University (BUAA)</a>. He currently serves as Vice Dean of the School of Computer Science, Director of the Beijing Key Laboratory of Intelligent Native Data Systems.
 
 He received his Ph.D. in Computer Science and Engineering from the <a href="http://www.cse.ust.hk/" target="_blank" style="text-decoration:none;">Department of Computer Science and Engineering</a> at <a href="http://www.ust.hk/" target="_blank" style="text-decoration:none;">The Hong Kong University of Science and Technology (HKUST)</a> in 2014, under the supervision of <a href="http://www.cse.ust.hk/~leichen/" target="_blank" style="text-decoration:none;">Prof. Lei Chen</a>, and was selected for Beihang University's Excellence 100 Program in 2015. He also received a Master's degree in Software Engineering from <a href="http://ev.buaa.edu.cn/" target="_blank" style="text-decoration:none;">Beihang University</a> and a dual bachelor's degree in Economics from <a href="https://www.ccer.pku.edu.cn/" target="_blank" style="text-decoration:none;">China Centre for Economic Research (CCER)</a> at <a href="http://english.pku.edu.cn/" target="_blank" style="text-decoration:none;">Peking University</a>.
 
-His research focuses on federated learning, vector database systems, AI-ready data engines, and LLM agents. He has published over 100 papers in leading big data and AI journals and conferences, including TODS, VLDBJ, TKDE, SIGMOD, SIGKDD, and VLDB, and has over 20,000 Google Scholar citations. He has led projects under China's National Key R&D Program on Next Generation Artificial Intelligence and key projects of the National Natural Science Foundation of China. His honors include the First Prize for Natural Science (ranked first) and Young Scientist Award from the Chinese Institute of Electronics, Alibaba DAMO Academy's inaugural Young Fellow Award, the Zhongchuang Software Talent Award, the Frontiers of Science Award at the International Congress of Basic Science, the ACM KDD China Rising Star Award, and multiple best paper and competition championship awards. He was named to the 2022 Outstanding Teachers in Computer Science program. He is an Executive Editorial Board Member of <i>Frontiers of Computer Science</i>, a member of the editorial boards of <i>IEEE TKDE</i> and <i>PVLDB</i>, and served as Program Committee Co-Chair of DASFAA 2024.
 <br/><br/>
 
 <b>Office:</b> G1135, New main building, Beihang University<br/>
@@ -22,11 +21,23 @@ His research focuses on federated learning, vector database systems, AI-ready da
 Research Interests
 ------
 
-+ Federated learning: federated LLMs, federated fine-tuning, federated retrieval-augmented generation
-+ AI-ready data engines: multimodal data refinement, training data synthesis
-+ Vector databases: ultra-large-scale vector retrieval, hybrid search
-+ LLM agents: agent memory, agent-native databases
-+ Spatiotemporal big data intelligent computing: spatiotemporal foundation models, time-series forecasting, trajectory mining
++ Federated learning
+  + federated LLMs
+  + federated fine-tuning
+  + federated retrieval-augmented generation
++ AI-ready data engines
+  + multimodal data curation
+  + training data synthesis
++ Vector databases
+  + large-scale vector retrieval
+  + hybrid search
++ LLM agents
+  + agent memory
+  + agent-native databases
++ Spatiotemporal big data intelligent computing
+  + spatiotemporal foundation models
+  + time-series forecasting
+  + trajectory mining
 
 
 
