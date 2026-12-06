@@ -13,7 +13,7 @@ author_profile: true
   - IEEE Transactions on Big Data (TBD), 2018 - date
   - Frontiers of Computer Science (FCS), 2019 - 2022
 + **指导委员会**
-  - Steering Committee of [DASFAA](https://www.dasfaa.net/steering.htm), 2025 - date
+  - Steering Committee Member of [DASFAA](https://www.dasfaa.net/steering.htm), 2025 - date
 + **会议主席**
   - Program Committee (PC) Co-Chair of DASFAA 2024
   - Program Committee (PC) Area Chair of VLDB 2024, 2023
